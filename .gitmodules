@@ -1,0 +1,3 @@
+[submodule "dotfile/.config/nvim"]
+	path = dotfile/.config/nvim
+	url = git@github.com:PtahaOS/nvim-config
