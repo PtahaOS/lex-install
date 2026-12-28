@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-SETUP_PATH=$HOME/dev/lex
+SETUP_PATH=$HOME/dev/lex-install
 
 PACMAN_PACKEGE=(
     #Base
@@ -15,10 +15,12 @@ PACMAN_PACKEGE=(
     hyprlauncher
     #Audio
     pipewire pipewire-pulse
-    #GPU Drivers
-    nvidia-open nvidia-utils lib32-nvidia-utils
+    #GPU Drivers nvidia
+    nvidia-open nvidia-utils lib32-nvidia-utils nvidia-prime
+    #GPU Drivers AMD
+    mesa lib32-mesa vulkan-radeon lib32-vulkan-radeon
     #Programing
-    git
+    git github-cli
     python
     npm
     go go-tools gofumpt
@@ -27,14 +29,16 @@ PACMAN_PACKEGE=(
     clang gcc make cmake
     lua luarocks stylua
     neovim ripgrep tree-sitter tree-sitter-cli wl-clipboard fd
-    tmux
     #Desktop
     swaync
     #Fonts
-    ttf-jetbrains-mono-nerd
-    ttf-nerd-fonts-symbols-mono
-    noto-fonts-emoji
+    ttf-jetbrains-mono-nerd ttf-nerd-fonts-symbols-mono noto-fonts-emoji ttf-liberation
+    # Amane
+    wayland libxkbcommon fontconfig vulkan-icd-loader libpulse pam
+    # Steam
+    steam xorg-xwayland
     #Other
+    tmux
     keepassxc
 )
 

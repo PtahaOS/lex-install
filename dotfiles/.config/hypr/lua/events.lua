@@ -1,6 +1,5 @@
-
-hl.on("hyprland.start", function () 
-  hl.exec_cmd("swaync")
-  hl.exec_cmd("awww-daemon")
+hl.on("hyprland.start", function()
+	hl.exec_cmd("helium-browser")
+	hl.exec_cmd("swaync")
+	hl.exec_cmd("awww-daemon")
 end)
-

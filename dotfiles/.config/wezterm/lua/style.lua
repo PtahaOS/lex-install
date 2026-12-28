@@ -20,11 +20,11 @@ wezterm.on("format-tab-title", function(tab, _, _, _, _, max_width)
 	local title = tab_title(tab)
 	if tab.is_active then
 		return {
-			{ Text = wezterm.truncate_right(" " .. title.tab_id .. title .. " ", max_width) },
+			{ Text = wezterm.truncate_right(" " .. (title.tab_index + 1) .. ":" .. title .. " ", max_width) },
 		}
 	else
 		return {
-			{ Text = wezterm.truncate_right(" " .. title.tab_id .. title .. " ", max_width) },
+			{ Text = wezterm.truncate_right(" " .. (title.tab_index + 1) .. ":" .. title .. " ", max_width) },
 		}
 	end
 end)
@@ -42,7 +42,7 @@ function style.apply(config)
 
 	-- Fonts
 	config.font = wezterm.font_with_fallback({
-		"JetBrains Mono Nerd Font",
+		"JetBrainsMono Nerd Font",
 		"Symbols Nerd Font Mono",
 		"Noto Color Emoji",
 	})
